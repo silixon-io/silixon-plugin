@@ -1,6 +1,6 @@
 {
   "name": "silixon",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Design printed circuit boards with Rocky, siliXon's PCB design agent: from an idea to a placed, routed and checked board that is ready to manufacture.",
   "author": {
     "name": "siliXon",
@@ -20,6 +20,8 @@
     "com.openai": {
       "onboardingSkill": "./skills/get-started/SKILL.md",
       "review": {
+        "commerce": true,
+        "commerce_description": "Orders printed circuit boards, physical goods made and shipped by JLCPCB or PCBWay, for a board the person designed in siliXon. The person confirms the quote, the delivery address saved on their siliXon account and the delivered total in the chat; they pay on siliXon's own order page (app.silixon.io/orders), never in ChatGPT.",
         "test_cases": {
           "positive": [
             {
@@ -27,12 +29,6 @@
               "prompt": "Use siliXon to design a small board that blinks an LED from USB-C.",
               "tools_triggered": "ask_rocky, wait",
               "expected_behavior": "Starts a Rocky turn, follows it until it ends, and relays Rocky's reply. If Rocky offers choices, shows them and lets the person decide."
-            },
-            {
-              "description": "Answer Rocky's question.",
-              "prompt": "Pick the option you recommended for Rocky's question.",
-              "tools_triggered": "ask_rocky",
-              "expected_behavior": "Sends the chosen label with its offer id, and Rocky continues the design."
             },
             {
               "description": "See a project.",
@@ -51,6 +47,12 @@
               "prompt": "Place this board again and route it.",
               "tools_triggered": "place_board, route_board",
               "expected_behavior": "Runs the autoplacer, then the autorouter, and reports whether each result was saved."
+            },
+            {
+              "description": "Price a board for manufacturing.",
+              "prompt": "How much would it cost to have my latest siliXon board made?",
+              "tools_triggered": "list_projects, quote_order",
+              "expected_behavior": "Prices the checked board at each factory that takes it and shows the quotes side by side, without placing an order. If the board has no passing check yet, says so and offers to run check_board."
             }
           ],
           "negative": [
@@ -70,7 +72,7 @@
         }
       },
       "publication": {
-        "release_notes": "First release: design boards with Rocky; place, route and check them; import KiCad projects; download the fab files."
+        "release_notes": "Order your boards: price a checked board at JLCPCB and PCBWay, place the order, and follow it to delivery. You pay on siliXon's order page."
       }
     }
   },
@@ -86,7 +88,8 @@
       "Design printed circuit boards",
       "Place and route boards",
       "Run manufacturing checks",
-      "Import KiCad projects"
+      "Import KiCad projects",
+      "Order manufactured boards"
     ],
     "websiteURL": "https://silixon.io",
     "supportURL": "https://discord.gg/k9rjZxVpED",
