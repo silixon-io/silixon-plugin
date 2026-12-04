@@ -1,7 +1,7 @@
 {
   "name": "silixon",
   "displayName": "siliXon",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Design printed circuit boards with Rocky, siliXon's PCB design agent: from an idea to a placed, routed and checked board that is ready to manufacture.",
   "author": {
     "name": "siliXon",

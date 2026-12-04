@@ -7,6 +7,7 @@ This plugin connects your agent to the siliXon MCP server at `https://app.silixo
 - ask Rocky for a board in plain English, send it photos, sketches and datasheets, and answer its questions;
 - place and route a board on siliXon's servers and run the manufacturing check;
 - download the KiCad project and the Gerbers;
+- order the boards from JLCPCB or PCBWay and follow them to delivery, paying on siliXon's order page;
 - import a KiCad project or a Specctra DSN;
 - show the live board in the chat, in clients that support MCP Apps.
 
