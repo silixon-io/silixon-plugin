@@ -31,12 +31,6 @@
               "expected_behavior": "Starts a Rocky turn, follows it until it ends, and relays Rocky's reply. If Rocky offers choices, shows them and lets the person decide."
             },
             {
-              "description": "Answer Rocky's question.",
-              "prompt": "Pick the option you recommended for Rocky's question.",
-              "tools_triggered": "ask_rocky",
-              "expected_behavior": "Sends the chosen label with its offer id, and Rocky continues the design."
-            },
-            {
               "description": "See a project.",
               "prompt": "Show me my latest siliXon project.",
               "tools_triggered": "list_projects, read_board",
