@@ -11,7 +11,7 @@ This plugin connects your agent to the siliXon MCP server at `https://app.silixo
 - import a KiCad project or a Specctra DSN;
 - show the live board in the chat, in clients that support MCP Apps.
 
-A siliXon account is required. Connecting opens siliXon's sign-in, where you can also create one. Your plan gives an agent exactly what it gives you in the app, and an agent you connect works only on projects you can open. Disconnect an agent at any time from your account's Sign-in & security page.
+A siliXon account is required. Connecting opens siliXon's sign-in, where you can also create one. Your plan gives an agent exactly what it gives you in the app, and an agent you connect works only on projects you can open. Disconnect an agent at any time from Settings → Connections.
 
 ## Install
 
