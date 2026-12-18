@@ -35,6 +35,7 @@ claude plugin install silixon@silixon
 | `get-started` | Connect siliXon and see what it can do. |
 | `design-a-board` | Design or change a board with Rocky. |
 | `check-and-fix-a-board` | Check a board for manufacturing, then place, route or fix it. |
+| `order-boards` | Price and order a board, and replace a part the factory is out of. |
 | `import-a-project` | Import a KiCad project or a Specctra DSN. |
 
 ## Layout
